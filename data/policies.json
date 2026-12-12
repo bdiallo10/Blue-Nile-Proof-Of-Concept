@@ -1,0 +1,64 @@
+
+[
+    {
+      "id": "POL001",
+      "title": "Shipping Policy",
+      "category": "Shipping",
+      "description": "Blue Nile offers domestic and international shipping to supported destinations worldwide. Delivery times depend on product availability, customer location, and shipping method."
+    },
+    {
+      "id": "POL002",
+      "title": "Shipping Insurance Policy",
+      "category": "Shipping",
+      "description": "All jewelry shipments are insured during transportation. Customers should contact customer service immediately if a package is lost, damaged, or not delivered."
+    },
+    {
+      "id": "POL003",
+      "title": "International Shipping Policy",
+      "category": "Shipping",
+      "description": "International shipping is available to supported countries. Customers may be responsible for applicable customs duties, import taxes, and other destination-specific charges."
+    },
+    {
+      "id": "POL004",
+      "title": "Return Policy",
+      "category": "Returns",
+      "description": "Customers may return eligible jewelry within 30 days of delivery. Items must be in their original condition and include the original packaging and relevant documentation. Customized or personalized items may be subject to restrictions."
+    },
+    {
+      "id": "POL005",
+      "title": "Refund Policy",
+      "category": "Refunds",
+      "description": "Refunds are issued to the original payment method after returned items have been received, inspected, and approved. Processing times may vary depending on the payment provider."
+    },
+    {
+      "id": "POL006",
+      "title": "Payment Policy",
+      "category": "Payment",
+      "description": "Customers can purchase jewelry using supported credit cards, debit cards, and other available payment methods. All payment transactions must be processed through secure payment systems."
+    },
+    {
+      "id": "POL007",
+      "title": "Warranty Policy",
+      "category": "Warranty",
+      "description": "Eligible jewelry products are covered against manufacturing defects under applicable warranty terms. Damage caused by accidents, misuse, unauthorized modifications, or normal wear and tear may not be covered."
+    },
+    {
+      "id": "POL008",
+      "title": "Order Cancellation Policy",
+      "category": "Orders",
+      "description": "Customers may request order cancellation before their order has been processed or shipped. Customized jewelry and orders already in production may be subject to cancellation restrictions."
+    },
+    {
+      "id": "POL009",
+      "title": "Customer Privacy Policy",
+      "category": "Privacy",
+      "description": "Customer information must be protected against unauthorized access, disclosure, and misuse. Personal information should only be collected and processed for authorized purposes such as order fulfillment, customer service, and account management."
+    },
+    {
+      "id": "POL010",
+      "title": "Order Verification Policy",
+      "category": "Security",
+      "description": "For the AI Personal Jeweler proof of concept, customers must provide their order number, phone number, and ZIP code before accessing synthetic order information. The chatbot must not disclose information belonging to other customers or modify existing orders."
+    }
+  ]
+  

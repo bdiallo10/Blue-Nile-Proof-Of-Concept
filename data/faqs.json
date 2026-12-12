@@ -1,0 +1,54 @@
+
+[
+    {
+      "id": "FAQ001",
+      "question": "What is Blue Nile?",
+      "answer": "Blue Nile is an online jewelry retailer specializing in diamonds, engagement rings, wedding rings, necklaces, earrings, and other fine jewelry."
+    },
+    {
+      "id": "FAQ002",
+      "question": "Where is Blue Nile located?",
+      "answer": "Blue Nile was founded in Seattle, Washington, in 1999. The company operates primarily online and serves customers around the world."
+    },
+    {
+      "id": "FAQ003",
+      "question": "Does Blue Nile offer international shipping?",
+      "answer": "Blue Nile offers international shipping to many countries worldwide. Shipping availability, delivery times, customs duties, and taxes may vary depending on the destination."
+    },
+    {
+      "id": "FAQ004",
+      "question": "Are Blue Nile shipments insured?",
+      "answer": "Blue Nile provides insured shipping to protect jewelry purchases against loss or damage during transportation, subject to applicable shipping terms."
+    },
+    {
+      "id": "FAQ005",
+      "question": "Does Blue Nile have physical stores?",
+      "answer": "Yes. Although Blue Nile operates primarily online, it also has physical showrooms in select locations across the United States where customers can view jewelry and receive personalized assistance."
+    },
+    {
+      "id": "FAQ006",
+      "question": "What types of jewelry does Blue Nile sell?",
+      "answer": "Blue Nile offers a wide selection of fine jewelry, including engagement rings, wedding bands, diamond rings, necklaces, earrings, bracelets, and gemstone jewelry."
+    },
+    {
+      "id": "FAQ007",
+      "question": "Can I customize my engagement ring?",
+      "answer": "Yes. Blue Nile offers engagement ring customization options that allow customers to select a diamond, ring setting, metal type, and design based on their preferences and budget."
+    },
+    {
+      "id": "FAQ008",
+      "question": "How can I track my order?",
+      "answer": "You can track your order through the Blue Nile website or by contacting customer service. In the AI Personal Jeweler demo, you can look up your order using your order number, phone number, and ZIP code."
+    },
+    {
+      "id": "FAQ009",
+      "question": "Can Blue Nile help me find jewelry within my budget?",
+      "answer": "Yes. Blue Nile offers jewelry across different price ranges. The AI Personal Jeweler can recommend products based on your budget, preferred jewelry category, style, and occasion."
+    },
+    {
+      "id": "FAQ010",
+      "question": "Does Blue Nile accept returns?",
+      "answer": "Blue Nile accepts eligible jewelry returns subject to its return policy. Return eligibility, deadlines, and conditions may vary depending on the product and customization options. Customers should review the official return policy before making a purchase."
+    }
+  ]
+  

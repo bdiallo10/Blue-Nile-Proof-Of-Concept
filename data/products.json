@@ -1,0 +1,109 @@
+
+[
+    {
+      "id": "BN001",
+      "name": "Classic Solitaire Diamond Ring",
+      "category": "Rings",
+      "price": 1000,
+      "description": "Elegant solitaire diamond ring in 14K white gold. Ideal for engagements and special occasions."
+    },
+    {
+      "id": "BN002",
+      "name": "Princess Cut Diamond Ring",
+      "category": "Rings",
+      "price": 3500,
+      "description": "Beautiful princess-cut diamond ring set in 18K white gold. Perfect for engagements."
+    },
+    {
+      "id": "BN003",
+      "name": "Oval Diamond Engagement Ring",
+      "category": "Rings",
+      "price": 7500,
+      "description": "Elegant oval-cut diamond engagement ring in platinum with a modern design."
+    },
+    {
+      "id": "BN004",
+      "name": "Emerald Cut Diamond Ring",
+      "category": "Rings",
+      "price": 15000,
+      "description": "Luxury emerald-cut diamond ring in platinum. Designed for customers seeking sophisticated jewelry."
+    },
+    {
+      "id": "BN005",
+      "name": "Luxury Halo Diamond Ring",
+      "category": "Rings",
+      "price": 25000,
+      "description": "Premium diamond engagement ring featuring a large center diamond surrounded by smaller diamonds in platinum."
+    },
+    {
+      "id": "BN006",
+      "name": "Classic Gold Pendant Necklace",
+      "category": "Necklaces",
+      "price": 1200,
+      "description": "Elegant 14K yellow gold pendant necklace. Ideal for birthdays and everyday wear."
+    },
+    {
+      "id": "BN007",
+      "name": "Diamond Solitaire Necklace",
+      "category": "Necklaces",
+      "price": 2800,
+      "description": "Classic solitaire diamond pendant necklace in 14K white gold. Perfect for anniversaries and gifts."
+    },
+    {
+      "id": "BN008",
+      "name": "Sapphire Diamond Necklace",
+      "category": "Necklaces",
+      "price": 5500,
+      "description": "Beautiful blue sapphire necklace surrounded by diamonds in 18K white gold."
+    },
+    {
+      "id": "BN009",
+      "name": "Emerald Diamond Pendant Necklace",
+      "category": "Necklaces",
+      "price": 9500,
+      "description": "Luxury emerald gemstone pendant surrounded by brilliant diamonds in platinum."
+    },
+    {
+      "id": "BN010",
+      "name": "Luxury Diamond Tennis Necklace",
+      "category": "Necklaces",
+      "price": 18000,
+      "description": "Premium diamond tennis necklace featuring a continuous row of diamonds set in 18K white gold."
+    },
+    {
+      "id": "BN011",
+      "name": "Classic Gold Hoop Earrings",
+      "category": "Earrings",
+      "price": 1000,
+      "description": "Elegant 14K yellow gold hoop earrings suitable for everyday wear and special occasions."
+    },
+    {
+      "id": "BN012",
+      "name": "Diamond Stud Earrings",
+      "category": "Earrings",
+      "price": 2500,
+      "description": "Classic round diamond stud earrings set in 14K white gold. Perfect for gifts and anniversaries."
+    },
+    {
+      "id": "BN013",
+      "name": "Pearl Diamond Drop Earrings",
+      "category": "Earrings",
+      "price": 4500,
+      "description": "Elegant pearl drop earrings accented with diamonds in 18K white gold."
+    },
+    {
+      "id": "BN014",
+      "name": "Sapphire Diamond Earrings",
+      "category": "Earrings",
+      "price": 8500,
+      "description": "Luxury blue sapphire earrings surrounded by diamonds in platinum."
+    },
+    {
+      "id": "BN015",
+      "name": "Luxury Diamond Chandelier Earrings",
+      "category": "Earrings",
+      "price": 15000,
+      "description": "Premium chandelier earrings featuring multiple brilliant diamonds in an elegant platinum setting."
+    }
+  ]
+  
