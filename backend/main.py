@@ -56,7 +56,10 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=[
+        "http://localhost:3000",
+        "http://blue-nile-proof-of-concept-nd76fqsvx-bdiallo10.vercel.app",
+    ],
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
