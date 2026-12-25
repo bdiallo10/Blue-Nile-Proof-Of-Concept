@@ -34,7 +34,7 @@ type ChatResponse = {
 
 const API_URL =
   process.env.NEXT_PUBLIC_API_URL ||
-  "http://localhost:8000";
+  "https://blue-nile-proof-of-concept.onrender.com";
 
 const SUPPORT_PHONE =
   process.env.NEXT_PUBLIC_SUPPORT_PHONE || "";
