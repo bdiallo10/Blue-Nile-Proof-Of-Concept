@@ -58,7 +58,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
-        "blue-nile-proof-of-concept-nd76fqsvx-bdiallo10.vercel.app",
+        "https://blue-nile-proof-of-concept.vercel.app",
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
